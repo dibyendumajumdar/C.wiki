@@ -3,17 +3,62 @@
 ### Operator precedence
 
 ```
-From decvax!harpo!npoiv!alice!research!dmr Fri Oct 22 01:04:10 1982
 
-Subject: Operator precedence
 
+My groups
+Home
+Starred
+
+
+Favourites
+Click on a group’s star icon to add it to your favourites
+
+
+Recently viewed
+
+
+Recent searches
+dennis ritchie net.lang.c
+research dmr net.lang.c
+research dmr
+authorname:"dmr" (in comp.compilers.lcc)
+authorname:"dennis" (in comp.compilers.lcc)
+
+
+Recently posted to
+Privacy - Terms of Service
+Message-ID: <bnews.research.310>
 Newsgroups: net.lang.c
+Path: utzoo!decvax!harpo!npoiv!alice!research!dmr
+X-Path: utzoo!decvax!harpo!npoiv!alice!research!dmr
+From: research!dmr
+Date: Fri Oct 22 03:39:32 1982
+Subject: Operator precedence
+Posted: Fri Oct 22 01:04:10 1982
+Received: Fri Oct 22 03:39:32 1982
 
-The priorities of && || vs. == etc. came about in the following way.Early C had no separate operators for & and && or | and ||. (Got that?) Instead it used the notion (inherited from B and BCPL) of “truth-value context”: where a Boolean value was expected, after “if” and “while” and so forth, the & and | operators were interpreted as && and || are now; in ordinary expressions, the bitwise interpretations were used. It worked out pretty well, but was hard to explain. (There was the notion of “top-level operators” in a truth-value context.) 
+The priorities of && || vs. == etc. came about in the following way.
+Early C had no separate operators for & and && or | and ||.
+(Got that?)  Instead it used the notion (inherited from B and BCPL)
+of "truth-value context": where a Boolean value was expected,
+after "if" and "while" and so forth, the & and | operators were interpreted
+as && and || are now; in ordinary expressions, the bitwise interpretations
+were used.  It worked out pretty well, but was hard to explain.
+(There was the notion of "top-level operators" in a truth-value context.)
 
-The precedence of & and | were as they are now. Primarily at the urging of Alan Snyder, the && and || operators were added. This successfully separated the concepts of bitwise operations and short-circuit Boolean evaluation. However, I had cold feet about the precedence problems. For example, there were lots of programs with things like if (a==b & c==d)…
+The precedence of & and | were as they are now.
 
-In retrospect, it would have been better to go ahead and change the precedence of & to higher than ==, but it seemed safer just to split & and && without moving & past an existing operator. (After all, we had several hundred kilobytes of source code, and maybe 3 installations….)
+Primarily at the urging of Alan Snyder, the && and || operators were
+added. This successfully separated the concepts of bitwise operations and
+short-circuit Boolean evaluation.  However, I had cold feet about the
+precedence problems.  For example, there were lots of programs with
+things like
+	if (a==b & c==d) ...
+In retrospect it would have been better to go ahead and change the precedence
+of & to higher than ==, but it seemed safer just to split & and &&
+without moving & past an existing operator. (After all, we had several
+hundred kilobytes of source code, and maybe 3 installations....)
+	Dennis Ritchie
 ```
 
 ### Sign extension
