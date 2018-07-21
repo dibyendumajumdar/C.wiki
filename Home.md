@@ -3,30 +3,6 @@
 ### Operator precedence
 
 ```
-
-
-My groups
-Home
-Starred
-
-
-Favourites
-Click on a group’s star icon to add it to your favourites
-
-
-Recently viewed
-
-
-Recent searches
-dennis ritchie net.lang.c
-research dmr net.lang.c
-research dmr
-authorname:"dmr" (in comp.compilers.lcc)
-authorname:"dennis" (in comp.compilers.lcc)
-
-
-Recently posted to
-Privacy - Terms of Service
 Message-ID: <bnews.research.310>
 Newsgroups: net.lang.c
 Path: utzoo!decvax!harpo!npoiv!alice!research!dmr
