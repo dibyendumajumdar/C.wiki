@@ -15,3 +15,42 @@ The precedence of & and | were as they are now. Primarily at the urging of Alan 
 
 In retrospect, it would have been better to go ahead and change the precedence of & to higher than ==, but it seemed safer just to split & and && without moving & past an existing operator. (After all, we had several hundred kilobytes of source code, and maybe 3 installations….)
 ```
+
+### Sign extension
+
+```
+Relay-Version: version B 2.10 5/3/83; site utzoo.UUCP
+Path: utzoo!linus!genrad!mit-eddi!mit-vax!eagle!alice!research!dmr
+From: dmr@research.UUCP
+Newsgroups: net.lang.c
+Subject: re type casting
+Message-ID: <353@research.UUCP>
+Date: Thu, 9-Jun-83 23:54:56 EDT
+Article-I.D.: research.353
+Posted: Thu Jun  9 23:54:56 1983
+Date-Received: Fri, 10-Jun-83 11:37:43 EDT
+Lines: 22
+
+decvax!betz wondered about the construction
+
+	char c;
+	...  (unsigned) c;
+
+His example was more complicated but this is the essence.  What is supposed
+to happen is that the character is promoted to int, then cast to unsigned.
+In other words, the sign extension is not prevented (which is what he
+wants to accomplish, as portably and cheaply as possible).
+
+In other words the v7 and DECUS compilers are wrong.  Unfortunately
+they are not wrong by accident, or at least my compiler isn't.
+To my shame I put in the construction as a special hack to accomplish
+essentially the same thing as Betz wanted.  (This was before the unsigned
+char type went in.)  In such ways do one's past sins come back to haunt one.
+
+If you really want portability to compilers that don't have unsigned char,
+I'm afraid you'll have to use the explicit mask.  At that, it may
+not be too bad.  The 11 code generator would need to generate the mask
+instruction anyway, and the Vax -O optimizer is smart enough to get rid of it.
+
+		Dennis Ritchie
+```
