@@ -3,28 +3,16 @@
 ### Operator ++
 ```
 Relay-Version: version B 2.10 5/3/83; site utzoo.UUCP
-
 Path: utzoo!watmath!clyde!burl!ulysses!allegra!alice!dutoit!dmr
-
 From: dmr@dutoit.UUCP
-
 Newsgroups: net.lang.c
-
 Subject: Where did ++ come from?
-
 Message-ID: <2140@dutoit.UUCP>
-
 Date: Sat, 21-Jun-86 04:22:22 EDT
-
 Article-I.D.: dutoit.2140
-
 Posted: Sat Jun 21 04:22:22 1986
-
 Date-Received: Sun, 22-Jun-86 04:24:10 EDT
-
 Lines: 36
-
-
 
 Phaedrus@eneevax guessed that a lot of notation in C came from PDP-11
 assembly language, and Chris Torek's reply did indeed drag me out
