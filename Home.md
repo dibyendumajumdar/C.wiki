@@ -75,3 +75,27 @@ instruction anyway, and the Vax -O optimizer is smart enough to get rid of it.
 
 		Dennis Ritchie
 ```
+
+### foo()*0
+
+Message-ID: <bnews.research.329>
+Newsgroups: net.lang.c
+Path: utzoo!decvax!harpo!eagle!mhtsa!alice!research!dmr
+X-Path: utzoo!decvax!harpo!eagle!mhtsa!alice!research!dmr
+From: research!dmr
+Date: Tue Feb  1 02:08:40 1983
+Subject: foo()*0
+Posted: Mon Jan 31 02:52:38 1983
+Received: Tue Feb  1 02:08:40 1983
+
+A couple of years ago I changed my C compiler not to throw out
+0*x, 0&x, and the like where  x  is an expression with side effects.
+I believed then and now that anyone who depended on such things was
+mad, and the recent examples have not convinced me otherwise.
+However, it was much easier to change the compiler than to attempt
+to argue the implausibility of each carefully crafted example.
+This is known in the trade as "covering your ass."
+
+The change occurred post-v7 so it is not visible outside Bell.
+
+		Dennis Ritchie
