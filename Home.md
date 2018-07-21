@@ -78,6 +78,7 @@ instruction anyway, and the Vax -O optimizer is smart enough to get rid of it.
 
 ### foo()*0
 
+```
 Message-ID: <bnews.research.329>
 Newsgroups: net.lang.c
 Path: utzoo!decvax!harpo!eagle!mhtsa!alice!research!dmr
