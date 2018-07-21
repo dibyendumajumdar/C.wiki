@@ -4,24 +4,14 @@
 
 ```
 Message-ID: <bnews.research.330>
-
 Newsgroups: net.lang.c
-
 Path: utzoo!decvax!harpo!npoiv!alice!research!dmr
-
 X-Path: utzoo!decvax!harpo!npoiv!alice!research!dmr
-
 From: research!dmr
-
 Date: Mon Dec 27 06:19:21 1982
-
 Subject: Pure and applied C
-
 Posted: Mon Dec 27 01:36:35 1982
-
 Received: Mon Dec 27 06:19:21 1982
-
-
 
 John Levine wondered whether, in the call bar(x++) with x global,
 bar would see the old or the incremented value of x.  The parameter
