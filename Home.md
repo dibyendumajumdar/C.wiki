@@ -1,5 +1,49 @@
 ## Notes
 
+### portability
+
+```
+Newsgroups: comp.lang.c
+Path: nntp.gmd.de!xlink.net!howland.reston.ans.net!gatech!udel!news.mathworks.com!yeshua.marcam.com!uunet!allegra!alice!dmr
+From: d...@research.att.com (Dennis Ritchie <7549-15328> 0112710)
+Subject: Re: Advanced Books
+Message-ID: <Cys3oL.C6y@research.att.com>
+Organization: AT&T Bell Labs, Murray Hill, NJ
+Date: Sat, 5 Nov 1994 05:09:57 GMT
+Lines: 30
+
+Keith Goatman quoted David Mohorn, who doubted that cool games
+like DOOM and Wolfenstein could be written in ANSI C.
+
+As has been mentioned here before, DOOM is almost
+completely in ANSI C, with a tiny but time-intensive part of
+the rendering algorithm in assembler.  Of course the
+interfaces to the screen, the keyboard, the mouse, and the soundbox
+use interfaces that are not defined by ANSI and are platform-specific.
+Probably some fraction of this is written in non-portable C and some
+in assembler.
+
+This is lesson 1: do as much as possible portably,
+isolate the rest.
+
+Here's the fun part of the story.  I was looking through
+old mail a couple of months ago and found a letter (sent in
+March) from a person named John Carmack, who praised the lcc compiler
+by Chris Fraser of our group and Dave Hanson of Princeton.
+Carmack found lcc nicer than gcc ("This has saved me SO much time
+(it was fun too)").  Having seen DOOM overtake most of
+the leisure time in our lab over the summer, I was now
+prepared to appreciate the significance of Carmack's letter.
+So I sent him some mail acknowledging his thanks.
+
+By return mail, we got a copy of the beta version of DOOM II.
+
+This is lesson 2: portability often pays off in unexpected ways.
+
+	Dennis Ritchie
+	d...@research.att.com
+```
+
 ### lvalues
 
 ```
