@@ -637,24 +637,14 @@ benefit of compiler writers and benchmarkers, and not for the user?
 
 ```
 Path: utzoo!utgpu!water!watmath!clyde!bellcore!faline!thumper!ulysses!andante!alice!dmr
-
 From: dmr@alice.UUCP
-
 Newsgroups: comp.lang.c
-
 Subject: Re: no noalias not negligible
-
 Message-ID: <7880@alice.UUCP>
-
 Date: 22 May 88 08:53:50 GMT
-
 Organization: AT&T Bell Laboratories, Murray Hill NJ
-
 Lines: 58
-
 Posted: Sun May 22 04:53:50 1988
-
-
 
 Since the noalias issue has surfaced again, I offer a few thoughts on the
 issue.
@@ -714,4 +704,44 @@ out, but it was too late for this standard.
 	Dennis Ritchie
 	research!dmr
 	d...@research.att.com
+```
+
+### volatile
+
+```
+Path: utzoo!attcan!uunet!lll-winken!lll-lcc!ames!nrl-cmf!ukma!gatech!rutgers!bellcore!faline!thumper!ulysses!andante!alice!dmr
+From: dmr@alice.UUCP
+Newsgroups: comp.lang.c
+Subject: optimization and volatile
+Message-ID: <8589@alice.UUCP>
+Date: 23 Dec 88 08:03:37 GMT
+Organization: AT&T Bell Laboratories, Murray Hill NJ
+Lines: 24
+
+For the record, I don't recall any transformation made by the PDP-11
+compiler or peephole optimizer that caused problems with device register
+references. Perhaps someone else has an example?  I'll try it out.
+
+To repeat myself from last year, I think it would
+have been plausible for X3J11 to do without 'volatile,' but certainly
+this would have required some words in the standard discussing the
+permissible effects of varying levels of optimization, and probably
+mandating compiler flags.  This is unpleasantly non-linguistic (but so
+too is the difference between hosted and non-hosted environments).
+
+It is certainly desirable that programs run fast, and optimization
+techniques evidently aid this goal; it is also desirable that programs
+mean what they seem to say.  Notions like device registers and
+asynchronous access to data (interrupts or multitasking) introduce
+serious conflicts between these goals, and the conflict needs to
+be relieved somehow (even if not perfectly).
+
+All in all, 'volatile' is not a bad compromise.  It trades additional
+language complexity and necessarily fishy semantics against improved
+visibility (both to the human and to the compiler) of the fishy parts.
+
+		Dennis Ritchie
+		research!dmr
+		d...@research.att.com
+
 ```
